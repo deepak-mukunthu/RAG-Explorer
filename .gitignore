@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+*.pyc
+dist/
+build/
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+build/
+.npm
+.yarn
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Data (generated at runtime)
+data/
+*.faiss
+*.pkl
+*.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.sublime-*
+.project
+.settings/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+logs/
+backend/server.log
+backend/backend.pid
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Claude Code (if present)
+.claude/
+
+# Model cache (sentence transformers)
+*.cache/
+models/
+
+# Package locks (keep package.json but not lock files if using multiple managers)
+# Uncomment if needed:
+# package-lock.json
+# yarn.lock
